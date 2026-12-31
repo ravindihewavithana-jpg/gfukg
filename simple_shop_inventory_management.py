@@ -4,25 +4,8 @@ items = []
 
 
 # Find an item using its code
-def search(code):
-    for item in items:
-        if item["code"] == code:
-            return item
-    return None
 
-
-# Add a new item
-def add_item():
-    code = input("Enter item code: ")
-    name = input("Enter item name: ")
-    price = float(input("Enter unit price: "))
-    quantity = int(input("Enter quantity: "))
-
-    item = {
-        "code": code,
-        "name": name,
-        "price": price,
-        "quantity": quantity
+       
     }
     items.append(item)
     print("Item added successfully!")
