@@ -7,13 +7,7 @@ items = []
 
        
     }
-    items.append(item)
-    print("Item added successfully!")
-
-
-# Display all items
-def view_items():
-    if len(items) == 0:
+    i
         print("No items in the shop.")
     else:
         for item in items:
